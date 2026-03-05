@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissor Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="scoreboard">
+        <div class="title">
+            <p style="margin-right: 29px;">ROCK</p>
+            <p style="margin-right: 22px;">PAPER</p>
+            <p>SCISSOR</p>
+        </div>
+        <div class="score">
+            <div class="score-box">
+                <p>COMPUTER <br> SCORE</p>
+                <span id="pcscore">0</span>
+            </div>
+            <div class="score-box">
+                <p>YOUR <br> SCORE</p>
+                <span id="userscore">0</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="game-container">
+
+        <div class="icons">
+            <section class="rock-circle">
+                <div class="item" onclick="playGame('rock')">
+                    <img src="images/rock_img.png" alt="">
+                </div>
+            </section>
+            <section class="scissor-circle">
+                <div class="item" onclick="playGame('scissors')">
+                    <img id="scissor_img" src="images/scissors_img.png" alt="">
+                </div>
+            </section>
+            <section class="paper-circle">
+                <div class="item" onclick="playGame('paper')">
+                    <img src="images/paper_img.png" alt="">
+                </div>
+            </section>
+        </div>
+
+        <button class="btn-rule">RULES</button>
+        <button class="btn-next hidden">NEXT</button>
+        <div class="rulespopup hidden">
+            <button class="btn-close">x</button>
+            <section class="rule-sec">
+                <h3>Game Rules</h3>
+                <ul>
+                    <li>Rock beats scissors, scissors beat paper, and paper beats rock.</li>
+                    <li>Agree ahead of time whether you’ll count off “rock, paper, scissors, shoot” or just “rock,
+                        paper, scissors.”</li>
+                    <li>Use rock, paper, scissors to settle minor decisions or simply play to pass the time</li>
+                    <li>If both players lay down the same hand, each player lays down another hand</li>
+                </ul>
+            </section>
+        </div>
+        <div class="screen hidden" id="win-modal">
+            <div class="picked">
+                <p>YOU PICKED</p>
+                <div class="option you-picked">
+                    <img src="" alt="">
+                </div>
+            </div>
+            <div class="result">
+                <h1 id="resultText"></h1>
+                <h3 id="subText"></h3>
+                <button class="play">PLAY AGAIN</button>
+            </div>
+            <div class="picked">
+                <p>PC PICKED</p>
+                <div class="option pc-picked">
+                    <img src="" alt="">
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div id="hurray-screen" class="screen hidden">
+        <div class="trophy">
+            <img src="images/star.png" alt="stars">
+            <img src="images/trophy.png" alt="trophy" id="cup">
+        </div>
+        <h1>HURRAY!!</h1>
+        <p>YOU WON THE GAME</p>
+        <button class="play">PLAY AGAIN</button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
